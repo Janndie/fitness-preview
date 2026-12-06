@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-labelledby="title desc">
+<title id="title">Поток AI-ассистента</title><desc id="desc">Поток текста и применение изменений проходят разными путями. Подтверждение выполняется сервером в контексте текущей сессии.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5c6c83"/></marker></defs>
+<rect x="1" y="1" width="1038" height="518" rx="22" fill="#f7f9fc" stroke="#d7e0ec"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="38" y="49" font-size="29" fill="#172940" font-weight="700" text-anchor="start">Поток AI-ассистента</text>
+<text x="39" y="79" font-size="16" fill="#293b52" font-weight="400" text-anchor="start">Поток текста и применение изменений проходят разными путями</text>
+<path d="M301 150 H385" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="343" y="140" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">запрос</text>
+<path d="M386 194 H302" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="343" y="183" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">SSE</text>
+<path d="M651 172 H736" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="692" y="158" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">SDK</text>
+<path d="M518 221 V295" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="558" y="263" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">вызов</text>
+<path d="M386 337 H302" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="343" y="324" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">черновик</text>
+<path d="M169 390 V429 H869 V391" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="520" y="450" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">отдельный запрос подтверждения</text>
+<rect x="36" y="127" width="265" height="94" rx="12" fill="#eaf2ff" stroke="#174382" stroke-opacity=".35"/>
+<text x="52" y="155" font-size="18" fill="#174382" font-weight="700" text-anchor="start">Диалог</text>
+<text x="52" y="179" font-size="14" fill="#174382" font-weight="400" text-anchor="start">Вопрос пользователя</text>
+<text x="52" y="199" font-size="14" fill="#174382" font-weight="400" text-anchor="start">Текст в интерфейсе</text>
+<rect x="386" y="127" width="265" height="94" rx="12" fill="#e6f5f2" stroke="#125a4f" stroke-opacity=".35"/>
+<text x="402" y="155" font-size="18" fill="#125a4f" font-weight="700" text-anchor="start">Сервер генерации</text>
+<text x="402" y="179" font-size="14" fill="#125a4f" font-weight="400" text-anchor="start">Контекст беседы</text>
+<text x="402" y="199" font-size="14" fill="#125a4f" font-weight="400" text-anchor="start">Бюджет шагов и отмена</text>
+<rect x="737" y="127" width="267" height="94" rx="12" fill="#fff2e1" stroke="#7a4512" stroke-opacity=".35"/>
+<text x="753" y="155" font-size="18" fill="#7a4512" font-weight="700" text-anchor="start">Gemini</text>
+<text x="753" y="179" font-size="14" fill="#7a4512" font-weight="400" text-anchor="start">Поток текста</text>
+<text x="753" y="199" font-size="14" fill="#7a4512" font-weight="400" text-anchor="start">Запросы инструментов</text>
+<rect x="386" y="296" width="265" height="94" rx="12" fill="#e6f5f2" stroke="#125a4f" stroke-opacity=".35"/>
+<text x="402" y="324" font-size="18" fill="#125a4f" font-weight="700" text-anchor="start">Инструменты</text>
+<text x="402" y="348" font-size="14" fill="#125a4f" font-weight="400" text-anchor="start">Валидация аргументов</text>
+<text x="402" y="368" font-size="14" fill="#125a4f" font-weight="400" text-anchor="start">Чтение в области владельца</text>
+<rect x="36" y="296" width="265" height="94" rx="12" fill="#eaf2ff" stroke="#174382" stroke-opacity=".35"/>
+<text x="52" y="324" font-size="18" fill="#174382" font-weight="700" text-anchor="start">Просмотр действия</text>
+<text x="52" y="348" font-size="14" fill="#174382" font-weight="400" text-anchor="start">Пользователь проверяет</text>
+<text x="52" y="368" font-size="14" fill="#174382" font-weight="400" text-anchor="start">и подтверждает действие</text>
+<rect x="737" y="296" width="267" height="94" rx="12" fill="#f4edff" stroke="#593586" stroke-opacity=".35"/>
+<text x="753" y="324" font-size="18" fill="#593586" font-weight="700" text-anchor="start">Транзакция записи</text>
+<text x="753" y="348" font-size="14" fill="#593586" font-weight="400" text-anchor="start">Проверка владельца</text>
+<text x="753" y="368" font-size="14" fill="#593586" font-weight="400" text-anchor="start">Эффект и отметка выполнения</text>
+<path d="M38 461 H1002" stroke="#d7e0ec"/>
+<text x="39" y="490" font-size="14" fill="#293b52" font-weight="400" text-anchor="start">Подтверждение выполняется сервером в контексте текущей сессии.</text>
+</g></svg>

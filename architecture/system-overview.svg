@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="488" viewBox="0 0 1040 488" role="img" aria-labelledby="title desc">
+<title id="title">Архитектура Fitness / ForMemes</title><desc id="desc">Границы доверия между устройством, прикладным сервером и хранилищем. Данные владельца привязаны к серверной сессии. Локальные снимки служат для отображения.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5c6c83"/></marker></defs>
+<rect x="1" y="1" width="1038" height="486" rx="22" fill="#f7f9fc" stroke="#d7e0ec"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="38" y="49" font-size="29" fill="#172940" font-weight="700" text-anchor="start">Архитектура Fitness / ForMemes</text>
+<text x="39" y="79" font-size="16" fill="#293b52" font-weight="400" text-anchor="start">Границы доверия между устройством, прикладным сервером и хранилищем</text>
+<path d="M301 179 H384" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="343" y="163" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">HTTPS</text>
+<path d="M650 179 H733" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="692" y="163" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">SQL</text>
+<path d="M169 226 V314" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="215" y="274" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">снимки</text>
+<path d="M517 226 V314" fill="none" stroke="#5c6c83" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<text x="564" y="274" font-size="14" fill="#293b52" font-weight="400" text-anchor="middle">запросы</text>
+<rect x="36" y="132" width="265" height="94" rx="12" fill="#eaf2ff" stroke="#174382" stroke-opacity=".35"/>
+<text x="52" y="160" font-size="18" fill="#174382" font-weight="700" text-anchor="start">React / PWA</text>
+<text x="52" y="184" font-size="14" fill="#174382" font-weight="400" text-anchor="start">Тренировка и дневник</text>
+<text x="52" y="204" font-size="14" fill="#174382" font-weight="400" text-anchor="start">Графики и 3D</text>
+<rect x="385" y="132" width="265" height="94" rx="12" fill="#e6f5f2" stroke="#125a4f" stroke-opacity=".35"/>
+<text x="401" y="160" font-size="18" fill="#125a4f" font-weight="700" text-anchor="start">Node.js / BFF</text>
+<text x="401" y="184" font-size="14" fill="#125a4f" font-weight="400" text-anchor="start">Сессия, проверка входа</text>
+<text x="401" y="204" font-size="14" fill="#125a4f" font-weight="400" text-anchor="start">Доменные операции</text>
+<rect x="734" y="132" width="270" height="94" rx="12" fill="#f4edff" stroke="#593586" stroke-opacity=".35"/>
+<text x="750" y="160" font-size="18" fill="#593586" font-weight="700" text-anchor="start">PostgreSQL</text>
+<text x="750" y="184" font-size="14" fill="#593586" font-weight="400" text-anchor="start">Записи и проекции</text>
+<text x="750" y="204" font-size="14" fill="#593586" font-weight="400" text-anchor="start">Транзакции, RLS</text>
+<rect x="36" y="315" width="265" height="94" rx="12" fill="#eaf2ff" stroke="#174382" stroke-opacity=".35"/>
+<text x="52" y="343" font-size="18" fill="#174382" font-weight="700" text-anchor="start">Хранилище устройства</text>
+<text x="52" y="367" font-size="14" fill="#174382" font-weight="400" text-anchor="start">Снимки экранов</text>
+<text x="52" y="387" font-size="14" fill="#174382" font-weight="400" text-anchor="start">Очередь записи подходов</text>
+<rect x="385" y="315" width="265" height="94" rx="12" fill="#fff2e1" stroke="#7a4512" stroke-opacity=".35"/>
+<text x="401" y="343" font-size="18" fill="#7a4512" font-weight="700" text-anchor="start">Внешние сервисы</text>
+<text x="401" y="367" font-size="14" fill="#7a4512" font-weight="400" text-anchor="start">Gemini, поиск продуктов</text>
+<text x="401" y="387" font-size="14" fill="#7a4512" font-weight="400" text-anchor="start">Каталог и медиа</text>
+<path d="M38 429 H1002" stroke="#d7e0ec"/>
+<text x="39" y="458" font-size="14" fill="#293b52" font-weight="400" text-anchor="start">Данные владельца привязаны к серверной сессии. Локальные снимки служат для отображения.</text>
+</g></svg>
